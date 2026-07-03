@@ -14,7 +14,7 @@ const NAV_LINKS = [
   { label: 'Home',      to: '/'          },
   { label: 'About Us',  to: '/about'     },
   { label: 'Solutions', to: '/solutions', dropdown: SOLUTION_LINKS },
-  { label: 'Sectors',   to: null         },
+  { label: 'Sectors',   to: '/sectors'   },
   { label: 'Careers',   to: null         },
   { label: 'Contact',   to: null         },
 ];

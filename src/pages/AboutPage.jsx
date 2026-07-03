@@ -22,11 +22,14 @@ const FOOTPRINT_STATS = [
 import { InteractiveTravelCard } from '../components/ui/3d-card';
 
 const LEADERS = [
-  { name: '[Leader Name]', role: 'Managing Director / Founder', quote: '"Insert personal leadership quote/strength here."', image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=800&auto=format&fit=crop', featured: true },
-  { name: '[Leader Name]', role: 'Director – Strategy & Growth', quote: '', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop' },
-  { name: '[Leader Name]', role: 'Director – Operations', quote: '', image: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=800&auto=format&fit=crop' },
-  { name: '[Leader Name]', role: 'Director – Finance & Corporate Services', quote: '', image: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=800&auto=format&fit=crop' },
-  { name: '[Leader Name]', role: 'Director – Human Capital & Workforce Solutions', quote: '', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=800&auto=format&fit=crop' },
+  { name: '[Ram Mankari]', role: 'Chairman & Managing Director', quote: '"Insert personal leadership quote/strength here."', image: 'https://www.catalystsolutions.eco/wp-content/uploads/2023/06/1-Ram-Mankari.png', featured: true },
+  { name: '[Dinesh Lamsal]', role: 'Chief Executive Officer', quote: '', image: 'https://www.catalystsolutions.eco/wp-content/uploads/2023/06/2-Dinesh-Lamsal.jpg' },
+  { name: '[Sachin Desai]', role: 'Chief Human Resource Officer', quote: '', image: 'https://www.catalystsolutions.eco/wp-content/uploads/2023/06/6-Sachin-Desai.png' },
+  { name: '[Parimal Dabhade]', role: 'Chief Financial Officer', quote: '', image: 'https://www.catalystsolutions.eco/wp-content/uploads/2023/06/5-Parimal-Dabhade.png' },
+  { name: '[Tarun Malik]', role: 'Director – IFM', quote: '', image: 'https://www.catalystsolutions.eco/wp-content/uploads/2023/09/Tarun.pic-PP.jpg' },
+  { name: '[Sontosh Lal]', role: 'Chief Business Officer – IFM', quote: '', image: 'https://www.catalystsolutions.eco/wp-content/uploads/2026/06/santosh-1.png' },
+  { name: '[Sanker Sreedharan]', role: 'Director – Human Capital & Workforce Solutions', quote: '', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=800&auto=format&fit=crop' },
+  { name: '[Sudeep Suren]', role: 'Vice President – Food Solutions', quote: '', image: 'https://www.catalystsolutions.eco/wp-content/uploads/2024/06/sudeep.jpg' },
 ];
 
 const CORE_VALUES = [

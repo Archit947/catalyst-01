@@ -3,6 +3,7 @@ import { Routes, Route, useLocation } from 'react-router-dom';
 import HomePage from './pages/HomePage';
 import AboutPage from './pages/AboutPage';
 import SolutionsPage from './pages/SolutionsPage';
+import SectorsPage from './pages/SectorsPage';
 import FoodServicesPage from './pages/solutions/FoodServicesPage';
 import FacilitiesPage from './pages/solutions/FacilitiesPage';
 import InfrastructurePage from './pages/solutions/InfrastructurePage';
@@ -23,6 +24,7 @@ export default function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/solutions" element={<SolutionsPage />} />
+        <Route path="/sectors" element={<SectorsPage />} />
         <Route path="/solutions/food-services" element={<FoodServicesPage />} />
         <Route path="/solutions/facilities" element={<FacilitiesPage />} />
         <Route path="/solutions/infrastructure" element={<InfrastructurePage />} />
