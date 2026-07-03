@@ -8,22 +8,22 @@ const themes = [
   {
     color: '#f0b454',
     rgb: '240, 180, 84',
-    titleHtml: 'Taste the <span class="highlight">Difference,</span><br>Taste the <span class="highlight">Good Life</span>',
-    desc: 'Discover healthy, fresh and organic meals cooked daily and delivered to your doorstep. Premium food delivery for the modern palate.',
+    titleHtml: 'Nourishing <span class="highlight">Experiences.</span><br>Enabling <span class="highlight">Performance.</span>',
+    desc: 'Food has the power to shape experiences far beyond the dining table. We design dining environments that combine nutrition, hospitality, and innovation — from workplaces to healthcare institutions and educational campuses.',
     pattern: '/food_pattern.svg',
   },
   {
     color: '#288821',
     rgb: '40, 136, 33',
-    titleHtml: 'Pioneering <span class="highlight">Green,</span><br>Driving <span class="highlight">Sustainability</span>',
-    desc: 'Partnering for a sustainable future. Explore our eco-friendly solutions and renewable energy initiatives designed to protect our planet.',
+    titleHtml: 'Spaces That <span class="highlight">Perform.</span><br>Experiences That <span class="highlight">Inspire.</span>',
+    desc: 'Exceptional facilities don\'t happen by chance. We deliver integrated facility management that enhances operational performance, elevates everyday experiences, and supports long-term value.',
     pattern: '/sus_pattern.svg',
   },
   {
     color: '#005191',
     rgb: '0, 81, 145',
-    titleHtml: 'Excellence in <span class="highlight">Operations,</span><br>Mastering <span class="highlight">Facilities</span>',
-    desc: 'Delivering top-tier facility management services. We ensure your spaces are clean, safe, and operating at peak efficiency.',
+    titleHtml: 'People at the <span class="highlight">Heart</span><br>of Everything <span class="highlight">We Do</span>',
+    desc: 'We partner with organizations to build healthier workplaces, safer communities, smarter infrastructure, and exceptional everyday experiences through integrated solutions that enhance well-being and drive performance.',
     pattern: '/fm_pattern.svg',
   },
 ];
@@ -168,8 +168,9 @@ export default function Hero({ cartPulseCount }) {
             dangerouslySetInnerHTML={{ __html: currentTheme.titleHtml }}
           />
           <p className="hero-desc" ref={descRef}>{currentTheme.desc}</p>
-          <div style={{ marginTop: 32 }}>
-            <a href="#menu" className="btn-primary">Explore</a>
+          <div style={{ marginTop: 32, display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+            <a href="#sectors" className="btn-primary">Explore Solutions</a>
+            <a href="#about-catalyst" className="btn-outline">Partner With Us</a>
           </div>
         </div>
 

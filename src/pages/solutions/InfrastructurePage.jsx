@@ -7,21 +7,24 @@ export default function InfrastructurePage() {
       accent="#27ae60"
       Icon={Zap}
       title="Infrastructure Solutions"
-      tagline="Supporting the Foundations of Growth"
+      tagline="Building Foundations for Progress. Delivering Infrastructure That Endures."
       intro={[
-        'Infrastructure is more than physical assets.',
-        'It is the foundation that enables economic activity, community development, connectivity, and progress.',
-        'Catalyst supports critical infrastructure through integrated operational solutions designed to improve reliability, efficiency, and long-term resilience.',
-        'From industrial environments to public infrastructure ecosystems, we help create foundations that perform today and adapt for tomorrow.',
+        'Infrastructure is more than construction — it is the foundation of growth, operational excellence, and long-term success.',
+        'Every project has the potential to shape how organizations operate, collaborate, and evolve.',
+        'At Catalyst, we bring together engineering expertise, disciplined project execution, and practical insight to develop infrastructure that is functional, resilient, and built for the future.',
+        'From industrial facilities and commercial developments to healthcare institutions and corporate campuses, our integrated approach ensures every project is delivered with precision, quality, and a clear focus on operational readiness.',
       ]}
       sections={[{
+        heading: 'Our Infrastructure Solutions',
         items: [
-          'Infrastructure Operations Support',
-          'Asset Maintenance & Management',
-          'Utility Services',
-          'Project Support Solutions',
-          'Smart Infrastructure Services',
-          'Sustainability & Environmental Programs',
+          'Construction Services',
+          'Industrial Infrastructure',
+          'Commercial Infrastructure',
+          'Healthcare Infrastructure',
+          'Institutional Infrastructure',
+          'Interior Fit-outs & Renovation',
+          'Project Management',
+          'MEP Engineering & Commissioning',
         ],
       }]}
       focus="Strengthening the systems that keep organizations and communities moving forward."

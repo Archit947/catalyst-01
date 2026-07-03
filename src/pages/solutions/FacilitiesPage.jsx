@@ -9,32 +9,32 @@ export default function FacilitiesPage() {
       title="Integrated Facilities Management"
       tagline="Creating Environments That Perform Effortlessly"
       intro={[
-        'Exceptional environments rarely happen by chance.',
-        'They are built through precision, consistency, and a relentless focus on experience.',
-        'Catalyst delivers integrated facility solutions that ensure environments remain safe, efficient, compliant, and future-ready.',
-        'By combining technical expertise with service excellence, we help organizations focus on their core priorities while we optimize the environments that support them.',
+        'A well-managed facility does more than support daily operations — it shapes first impressions, strengthens productivity, protects assets, and enhances every experience within it.',
+        'At Catalyst, Facility Management is approached as a strategic function that keeps workplaces, healthcare facilities, industrial sites, educational campuses, and commercial properties operating at their best.',
+        'By combining operational expertise, smart technology, and a hospitality-driven mindset, we deliver environments that are safe, efficient, welcoming, and ready to meet the demands of a rapidly evolving world.',
       ]}
       sections={[
         {
           heading: 'Soft Services',
           items: [
-            'Housekeeping & Cleaning',
-            'Workplace Support Services',
-            'Front Office Management',
-            'Pantry & Hospitality Services',
+            'Housekeeping & Professional Cleaning',
+            'Front Office & Reception Management',
+            'Pantry & Workplace Hospitality Services',
             'Landscaping & Horticulture',
             'Pest Management',
+            'Commercial Property Management',
           ],
         },
         {
           heading: 'Technical Services',
           items: [
-            'Engineering Operations',
-            'Electrical & Mechanical Maintenance',
+            'Engineering Operations & Maintenance',
+            'Electrical & Mechanical Systems',
             'HVAC Management',
             'Building Systems Management',
             'Energy Optimization',
             'Asset Lifecycle Management',
+            'Smart Facility Operations & Digital Audits',
           ],
         },
       ]}

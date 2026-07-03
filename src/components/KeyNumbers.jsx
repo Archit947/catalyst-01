@@ -43,7 +43,7 @@ const NUMBERS = [
   },
   {
     num: 'XX+',
-    label: 'Infrastructure Projects',
+    label: 'Infrastructure & Community Projects',
     desc: 'Contributing to sustainable growth and resilient ecosystems.',
     icon: '🏗️',
   },

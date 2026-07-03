@@ -16,22 +16,22 @@ const SECTORS = [
     iconBg: 'rgba(0,81,145,0.12)',
     title: 'Manufacturing, Industrial & Infrastructure',
     tagline: 'Powering the environments that drive industry forward.',
-    body: 'From manufacturing facilities to logistics networks and critical infrastructure, we create high-performing environments that strengthen operational continuity and business resilience.',
+    body: 'From manufacturing facilities to logistics networks and critical infrastructure, we create high-performing environments that strengthen operational continuity, workforce experience, and business resilience.',
   },
   {
     Icon: Landmark,
     color: '#288821',
     iconBg: 'rgba(40,136,33,0.12)',
     title: 'Infrastructure, Public Sector & Smart Cities',
-    tagline: 'As cities evolve, organizations require trusted partners to support large-scale infrastructure.',
-    body: 'Our approach focuses on creating sustainable environments that support future-ready communities.',
+    tagline: 'As cities and public spaces evolve, organizations require trusted partners to support large-scale infrastructure.',
+    body: 'Our approach focuses on creating sustainable environments that support future-ready communities and enable sustainable growth.',
   },
   {
     Icon: GraduationCap,
     color: '#7c3aed',
     iconBg: 'rgba(124,58,237,0.11)',
     title: 'Education & Community Living',
-    tagline: 'Environments where people learn, grow, and connect.',
+    tagline: 'Educational campuses and residential communities are more than physical spaces — they are environments where people learn, grow, and connect.',
     body: 'Catalyst helps schools, universities, student residences, and residential communities create safe, welcoming, and sustainable environments that enrich everyday experiences.',
   },
   {
@@ -40,7 +40,7 @@ const SECTORS = [
     iconBg: 'rgba(231,76,60,0.11)',
     title: 'Healthcare Technology Management',
     tagline: 'Supporting better care through people, technology, and operational excellence.',
-    body: 'We help hospitals and life sciences organizations enhance patient experiences, optimize clinical operations, and maximize the performance of critical healthcare technologies.',
+    body: 'We help hospitals, healthcare institutions, and life sciences organizations enhance patient experiences, optimize clinical operations, and maximize the performance of critical healthcare technologies while maintaining the highest standards of safety, compliance, and care quality.',
   },
 ];
 

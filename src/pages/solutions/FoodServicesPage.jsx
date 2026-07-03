@@ -9,20 +9,21 @@ export default function FoodServicesPage() {
       title="Food Services"
       tagline="Nourishing Experiences. Enabling Performance."
       intro={[
-        'Food has the power to do more than satisfy hunger.',
-        'It influences well-being, productivity, engagement, and everyday experiences.',
-        'Catalyst creates dining environments that bring together nutrition, quality, sustainability, and innovation to support healthier lifestyles and stronger communities.',
-        'From workplaces and healthcare environments to educational institutions and industrial facilities, we design food experiences that create value far beyond the plate.',
+        'Food has the power to shape experiences far beyond the dining table.',
+        'It influences wellbeing, productivity, collaboration, recovery, and everyday engagement.',
+        'At Catalyst, we partner with organizations to design food environments that combine nutrition, hospitality, operational excellence, and innovation. From corporate workplaces and industrial facilities to hospitals, educational institutions, and guest houses, every dining experience is thoughtfully managed to enhance satisfaction, efficiency, and long-term value.',
+        'Great food creates lasting impressions. It energizes workforces, supports patient recovery, enriches learning environments, and strengthens organizational culture.',
       ]}
       sections={[{
+        heading: 'Our Food Solutions',
         items: [
-          'Workplace Dining Solutions',
-          'Healthcare & Patient Nutrition Services',
+          'Workplace Dining',
           'Industrial & Manufacturing Catering',
-          'Institutional Food Services',
-          'Specialty Dining Concepts',
-          'Nutrition & Wellness Programs',
-          'Sustainable Food Operations',
+          'Patient Dining & Healthcare Nutrition',
+          'Educational Institution Catering',
+          'Cafeterias & Food Courts',
+          'Events & Conference Catering',
+          'Guest House Dining Management',
         ],
       }]}
       focus="Creating food experiences that nourish, engage, and inspire."
