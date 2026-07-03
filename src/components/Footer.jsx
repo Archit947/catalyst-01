@@ -1,25 +1,40 @@
-import { Camera, X, Globe, MapPin, Phone, Send } from 'lucide-react';
+import { Camera, X, Globe, MapPin, Phone, Mail } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
-const QUICK_LINKS = ['Home', 'Our Menu', 'About Us', 'Blog', 'Contact'];
-const CATEGORIES = ['Salads & Bowls', 'Grills & Mains', 'Pasta & Rice', 'Desserts', 'Fresh Drinks'];
+const QUICK_LINKS = [
+  { label: 'Home', to: '/' },
+  { label: 'About Us', to: '/about' },
+  { label: 'Solutions', to: '/solutions' },
+  { label: 'Sectors', to: '/sectors' },
+  { label: 'Contact', to: '#contact' },
+];
+
+const SOLUTIONS = [
+  { label: 'Food Services', to: '/solutions/food-services' },
+  { label: 'Integrated Facilities', to: '/solutions/facilities' },
+  { label: 'Infrastructure', to: '/solutions/infrastructure' },
+  { label: 'Healthcare Technology', to: '/solutions/healthcare' },
+  { label: 'Workforce Solutions', to: '/solutions/workforce' },
+];
 
 export default function Footer() {
   return (
-    <footer className="footer" id="about">
+    <footer className="footer" id="contact">
       <div className="container">
         <div className="footer-grid">
 
           <div className="footer-brand">
-            <a href="#" className="logo footer-logo">
-              <img src="/logo.webp" alt="Food Logo" style={{ height: 48, width: 'auto' }} />
-            </a>
+            <Link to="/" className="logo footer-logo">
+              <img src="/logo.webp" alt="Catalyst Logo" style={{ height: 48, width: 'auto' }} />
+            </Link>
             <p className="footer-tagline">
-              Fresh, organic, and delivered with love. Taste the difference in every bite.
+              Partnering with organizations to create healthier workplaces, safer communities,
+              and exceptional everyday experiences.
             </p>
             <div className="footer-social">
-              <a href="#" className="social-btn" aria-label="Instagram"><Camera size={18} /></a>
+              <a href="#" className="social-btn" aria-label="LinkedIn"><Globe size={18} /></a>
               <a href="#" className="social-btn" aria-label="Twitter"><X size={18} /></a>
-              <a href="#" className="social-btn" aria-label="Facebook"><Globe size={18} /></a>
+              <a href="#" className="social-btn" aria-label="Instagram"><Camera size={18} /></a>
             </div>
           </div>
 
@@ -27,39 +42,36 @@ export default function Footer() {
             <h4 className="footer-heading">Quick Links</h4>
             <ul className="footer-links">
               {QUICK_LINKS.map(link => (
-                <li key={link}><a href="#">{link}</a></li>
+                <li key={link.label}><Link to={link.to}>{link.label}</Link></li>
               ))}
             </ul>
           </div>
 
           <div className="footer-col">
-            <h4 className="footer-heading">Categories</h4>
+            <h4 className="footer-heading">Our Solutions</h4>
             <ul className="footer-links">
-              {CATEGORIES.map(cat => (
-                <li key={cat}><a href="#">{cat}</a></li>
+              {SOLUTIONS.map(sol => (
+                <li key={sol.label}><Link to={sol.to}>{sol.label}</Link></li>
               ))}
             </ul>
           </div>
 
           <div className="footer-col">
-            <h4 className="footer-heading">Newsletter</h4>
-            <p className="footer-newsletter-text">Subscribe for weekly deals and seasonal menu updates.</p>
-            <form className="footer-form" onSubmit={e => e.preventDefault()}>
-              <input type="email" placeholder="Your email" className="footer-input" autoComplete="email" />
-              <button type="submit" className="footer-submit" aria-label="Subscribe">
-                <Send size={16} />
-              </button>
-            </form>
+            <h4 className="footer-heading">Get In Touch</h4>
+            <p className="footer-newsletter-text">
+              Ready to create better environments? Let's start a conversation.
+            </p>
             <div className="footer-contact">
-              <span><MapPin size={14} /> 42 Gourmet Lane, New York</span>
-              <span><Phone size={14} /> +1 (555) 019-2000</span>
+              <span><MapPin size={14} /> India</span>
+              <span><Mail size={14} /> info@catalystservices.in</span>
+              <span><Phone size={14} /> +91 (0) 000-000-0000</span>
             </div>
           </div>
 
         </div>
 
         <div className="footer-bottom">
-          <span>© 2026 Food. All rights reserved.</span>
+          <span>© 2026 Catalyst Service Solutions. All rights reserved.</span>
           <div className="footer-legal">
             <a href="#">Privacy Policy</a>
             <a href="#">Terms of Service</a>
